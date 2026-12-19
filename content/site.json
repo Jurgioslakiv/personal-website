@@ -48,7 +48,7 @@
       {
         "id": "jen-sen",
         "month": "Dec",
-        "note": "Put The Jen Sen Experience online, a satirical strategy game. It’s free, in the browser. Tell me how your run went."
+        "note": "Put The Jen Sen Experience online. It’s a satirical strategy game about a chip company CEO, free in the browser, and if you play it I’d like to hear how your run went."
       },
       {
         "id": "precedent",
@@ -115,7 +115,7 @@
       },
       {
         "name": "The Jen Sen Experience",
-        "text": "Satirical strategy game. Free, in the browser.",
+        "text": "A satirical strategy game you can play for free in the browser.",
         "linkLabel": "Play it",
         "href": "/jen-sen/play/"
       }
@@ -511,7 +511,7 @@
           "detailLabel": "Side project",
           "when": "Sep-Dec 2026",
           "text": "A digital wargame about kids’ imaginative play. Each level, you make up a new rule to help you beat it, and that rule stays in the game for good. The catch is that the computer gets to use your rules against you in later levels, so you have to be careful what you invent. It’s half wargame, half roguelike, half turn-based tactics, half Calvinball. It’s free, in the browser.",
-          "status": "Finished. Still free to play.",
+          "status": "Finished",
           "links": [
             {
               "label": "Play it",
@@ -533,8 +533,8 @@
           "detailLabel": "Side project",
           "lookingForSomeone": true,
           "when": "Nov 2026-now",
-          "text": "A short satirical strategy game. You play the leather-jacketed CEO of ENVY, a chip company that starts out selling graphics cards to gamers and ends up propping up the whole AI economy. You make the number go up, bank favors with the President, juggle affairs with partners who all want something, and keep up the image of a devoted family man. Every run ends when the scandal breaks. It’s free, in the browser.",
-          "status": "Online now. Playtesters wanted: tell me how your run went.",
+          "text": "A short satirical strategy game where you play the leather-jacketed CEO of ENVY, a chip company that starts out selling graphics cards to gamers and somehow ends up propping up the entire AI economy. You make the number go up, bank favors with the President, juggle affairs with partners who all want something from you, and try to keep up the image of a devoted family man, right up until the scandal breaks and you find out whether the favors and the stock price were enough to save you. It’s free, and you can play it in the browser.",
+          "status": "Looking for playtesters",
           "links": [
             {
               "label": "Play it",
