@@ -443,6 +443,17 @@ for (const f of ["404.html", "strategy-exercises/index.html", "precedent/play/in
   await writeFile(p, (await readFile(p, "utf8")).replace("<!-- analytics -->", analytics));
 }
 
+// The Jen Sen Experience is a Ren'Py web build copied into pages/jen-sen/play/. Each rebuild
+// replaces its index.html, so analytics goes in before </head> here rather than by a marker.
+{
+  const p = `${OUT}/jen-sen/play/index.html`;
+  if (existsSync(p) && analytics) {
+    const page = await readFile(p, "utf8");
+    if (!page.includes("</head>")) throw new Error("jen-sen/play/index.html has no </head> for analytics");
+    await writeFile(p, page.replace("</head>", `${analytics}\n</head>`));
+  }
+}
+
 // The note box goes under Precedent here, and only here: the game itself is the same build that's on
 // itch, which has comments of its own.
 {

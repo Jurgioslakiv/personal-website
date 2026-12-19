@@ -42,9 +42,14 @@
     ]
   },
   "whatsNew": {
-    "date": "2026-11-12",
+    "date": "2026-12-18",
     "since": "Since the summer.",
     "items": [
+      {
+        "id": "jen-sen",
+        "month": "Dec",
+        "note": "Put The Jen Sen Experience online, a satirical strategy game. It’s free, in the browser. Tell me how your run went."
+      },
       {
         "id": "precedent",
         "month": "Nov",
@@ -107,6 +112,12 @@
         "text": "Free, in the browser.",
         "linkLabel": "Play it",
         "href": "/precedent/play/"
+      },
+      {
+        "name": "The Jen Sen Experience",
+        "text": "Satirical strategy game. Free, in the browser.",
+        "linkLabel": "Play it",
+        "href": "/jen-sen/play/"
       }
     ]
   },
@@ -459,7 +470,7 @@
       "id": "games",
       "name": "Games",
       "color": "#d0466b",
-      "rows": 2,
+      "rows": 3,
       "items": [
         {
           "id": "shade",
@@ -510,6 +521,25 @@
             {
               "label": "On itch.io",
               "href": "https://russhamer.itch.io/precedent"
+            }
+          ]
+        },
+        {
+          "id": "jen-sen",
+          "name": "The Jen Sen Experience",
+          "type": "own-time",
+          "start": "2026-11",
+          "end": "now",
+          "row": 2,
+          "detailLabel": "Side project",
+          "lookingForSomeone": true,
+          "when": "Nov 2026-now",
+          "text": "A short satirical strategy game. You play the leather-jacketed CEO of ENVY, a chip company that starts out selling graphics cards to gamers and ends up propping up the whole AI economy. You make the number go up, bank favors with the President, juggle affairs with partners who all want something, and keep up the image of a devoted family man. Every run ends when the scandal breaks. It’s free, in the browser.",
+          "status": "Online now. Playtesters wanted: tell me how your run went.",
+          "links": [
+            {
+              "label": "Play it",
+              "href": "/jen-sen/play/"
             }
           ]
         }
