@@ -506,13 +506,12 @@
           "name": "Precedent",
           "type": "own-time",
           "start": "2026-09",
-          "end": "now",
+          "end": "2026-12",
           "row": 0,
           "detailLabel": "Side project",
-          "lookingForSomeone": true,
-          "when": "Sep 2026-now",
+          "when": "Sep-Dec 2026",
           "text": "A digital wargame about kids’ imaginative play. Each level, you make up a new rule to help you beat it, and that rule stays in the game for good. The catch is that the computer gets to use your rules against you in later levels, so you have to be careful what you invent. It’s half wargame, half roguelike, half turn-based tactics, half Calvinball. It’s free, in the browser.",
-          "status": "Online now. Playtesters wanted: tell me what breaks.",
+          "status": "Finished. Still free to play.",
           "links": [
             {
               "label": "Play it",
